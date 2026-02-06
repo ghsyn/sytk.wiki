@@ -1,5 +1,3 @@
-## Development Convention
-
 ### 1. Commit Message
 🔗 **Template**
 ```
